@@ -1,0 +1,6 @@
+h3==4.4.2
+streamlit==1.57.0
+numpy==2.2.3
+pandas==2.2.3
+folium==0.19.5
+streamlit-folium==0.25.0
